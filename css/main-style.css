@@ -1,0 +1,458 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #ffffff; 
+    color: #ffffff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ШАПКА ТА БУРГЕР-МЕНЮ */
+.shapka {
+    background-color: #800000; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    position: relative;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.menushka {
+    position: relative;
+    display: inline-block;
+    padding: 10px 0;
+}
+
+.knopka-burger {
+    color: #ffffff;
+    font-size: 26px;
+    cursor: pointer;
+    transition: opacity 0.3s;
+}
+
+.menushka:hover .knopka-burger {
+    opacity: 0.7;
+}
+
+.vyplyvajuche-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background-color: #800000;
+    min-width: 180px;
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.3);
+    border-radius: 8px;
+    overflow: hidden;
+    z-index: 10;
+}
+
+.vyplyvajuche-menu a {
+    color: #ffffff;
+    padding: 12px 20px;
+    text-decoration: none;
+    display: block;
+    font-size: 16px;
+    transition: background-color 0.2s;
+}
+
+.vyplyvajuche-menu a:hover,
+.vyplyvajuche-menu a.active {
+    background-color: #a00000;
+}
+
+.menushka:hover .vyplyvajuche-menu {
+    display: flex;
+    flex-direction: column;
+}
+
+/* ФУТЕР (НИЗ СТОРІНКИ) */
+.nyz-sajtu {
+    background-color: #800000;
+    padding: 40px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-top: auto;
+}
+
+.nyz-livo {
+    max-width: 450px;
+}
+
+.nyz-livo h2 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.nyz-livo p {
+    font-size: 14px;
+    opacity: 0.9;
+    line-height: 1.5;
+}
+
+.nyz-pravo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 20px;
+}
+
+.soc-merezhi {
+    display: flex;
+    gap: 20px;
+}
+
+.soc-merezhi a {
+    color: #ffffff;
+    font-size: 24px;
+    transition: opacity 0.2s;
+}
+
+.soc-merezhi a:hover {
+    opacity: 0.7;
+}
+
+.kontakty {
+    text-align: right;
+    font-size: 12px;
+    line-height: 1.6;
+    opacity: 0.9;
+}
+
+.kontakty p:first-child {
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+/* ПЕРША СТОРІНКА (INDEX) */
+.storinka-home {
+    display: flex;
+    flex: 1;
+    background-color: #1a1a1a;
+    margin-top: -15px; 
+}
+
+.baleia {
+    width: 25%;
+    background-color: #161616;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    justify-content: center;
+}
+
+.kartka {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    background-color: #cccccc;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.kartka img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.holovna {
+    width: 75%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding-left: 60px;
+    overflow: hidden;
+}
+
+
+.fon-foto {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('../images/111.jpg'); 
+    background-size: cover;
+    background-position: center;
+    z-index: 1;
+}
+
+
+.fon-prapor {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('../images/pra.webp'); 
+    background-size: cover;
+    background-position: center;
+    opacity: 0.35;
+    z-index: 2;
+}
+
+.tekst-block {
+    position: relative;
+    z-index: 3;
+    max-width: 600px;
+}
+
+.tekst-block h1 {
+    font-size: 64px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+}
+
+.tekst-block p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 40px;
+    text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.8);
+}
+
+.knopka {
+    display: inline-block;
+    background-color: #800000;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 15px 40px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 12px;
+    transition: background 0.3s, transform 0.2s;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.knopka:hover {
+    background-color: #a00000;
+    transform: translateY(-2px);
+}
+
+/* СТИЛІ ДЛЯ ДРУГОЇ ТА ТРЕТЬОЇ СТОРІНОК (PLACES і LIFESTYLE) */
+.obgortka {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; 
+    background-color: #ffffff;
+}
+
+.vstup, 
+.blok-baza, 
+.blok-detali,
+.blok-media {
+    background-color: #800000;
+    padding: 50px 60px;
+}
+
+.blok-tekst {
+    background-color: #440000;
+    padding: 50px 60px;
+}
+
+.vstup {
+    display: flex;
+    justify-content: space-between;
+    background-color: #440000;
+    align-items: center;
+    gap: 40px;
+}
+
+.intro-text {
+    flex: 1;
+}
+
+.intro-text h2 {
+    font-size: 26px;
+    line-height: 1.4;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.intro-text p {
+    font-size: 16px;
+    line-height: 1.7;
+    opacity: 0.9;
+}
+
+.intro-flag-img {
+    width: 200px;
+    height: 120px;
+    background-color: #440000;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.intro-flag-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.place-section {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.blok-baza,
+.blok-media {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+}
+
+.place-info,
+.block-info {
+    flex: 1;
+}
+
+.place-info h3,
+.block-info h3 {
+    font-size: 24px;
+    line-height: 1.4;
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+
+.place-info p,
+.block-info p {
+    font-size: 16px;
+    line-height: 1.7;
+    opacity: 0.9;
+}
+
+.place-image {
+    width: 45%;
+    aspect-ratio: 16 / 10;
+    background-color: #5a0000;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.place-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.blok-detali {
+    display: flex;
+    justify-content: space-between;
+    gap: 60px;
+    background-color: #440000;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+.detail-col {
+    flex: 1;
+}
+
+.detail-col h4 {
+    font-size: 18px;
+    margin-bottom: 12px;
+    font-weight: bold;
+}
+
+.detail-col p {
+    font-size: 15px;
+    line-height: 1.6;
+    opacity: 0.85;
+}
+
+.blok-tekst h3 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.blok-tekst p {
+    font-size: 16px;
+    line-height: 1.7;
+    opacity: 0.9;
+}
+
+/* АДАПТИВНІСТЬ ТА МОБІЛЬНА ВЕРСІЯ */
+
+
+@media (max-width: 968px) {
+    .shapka {
+        padding: 20px 30px;
+    }
+
+    .storinka-home {
+        display: flex;
+        flex-direction: column;
+    }
+    .baleia {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        padding: 40px 30px;
+        gap: 30px;
+        background-color: #eae6e6;
+    }
+    .holovna {
+        width: 100%;
+        padding: 60px 30px;
+        order: -1;
+    }
+
+    .vstup, 
+    .blok-baza,
+    .blok-media {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 30px;
+    }
+    .place-image,
+    .intro-flag-img {
+        width: 100%;
+    }
+    .blok-detali {
+        flex-direction: column;
+        gap: 30px;
+    }
+    .vstup, 
+    .blok-baza, 
+    .blok-detali,
+    .blok-media, 
+    .blok-tekst {
+        padding: 40px 30px;
+    }
+
+    .nyz-sajtu {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 40px;
+        padding: 40px 30px;
+    }
+    .nyz-pravo {
+        align-items: flex-start;
+    }
+    .kontakty {
+        text-align: left;
+    }
+} 
